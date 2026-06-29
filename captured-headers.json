@@ -1,0 +1,14 @@
+{
+  "cache-control": "no-store",
+  "connection": "keep-alive",
+  "content-length": "58740",
+  "content-type": "application/json",
+  "cross-origin-resource-policy": "cross-origin",
+  "date": "Mon, 29 Jun 2026 00:23:32 GMT",
+  "etag": "\"YWdlbnRzL3N1cGVydmlzb3IvZTZhMDhjZWUtMzI2OS00ODIzLTg4ZWYtMzlkNGRkNTY3YzZkOmVlYWI5NzZlLTZkNDQtNDEzNS1iMDM2LTM0NmU4NzllZTkxOQ==:0000000000000000_0000000000001381:0000000000000000_0000000000001481\"",
+  "keep-alive": "timeout=5",
+  "stream-next-offset": "0000000000000000_0000000000001481",
+  "stream-up-to-date": "true",
+  "vary": "Origin",
+  "x-content-type-options": "nosniff"
+}
